@@ -192,7 +192,9 @@ Package: cairo-dock-dbus-plug-in
 Architecture: any
 Depends: cairo-dock-plug-in-data (= ${source:Version}),
          ${misc:Depends},
-         ${shlibs:Depends}
+         ${shlibs:Depends},
+         python3,
+         python3-gi
 Breaks: cairo-dock-dbus-plugin (<< 2.4.0~2-1)
 Replaces: cairo-dock-dbus-plugin (<< 2.4.0~2-1)
 Suggests: cairo-dock-dbus-plug-in-interface-python (>= ${source:Version}),
@@ -206,7 +208,7 @@ Description: Dbus plug-in for Cairo-dock
 
 Package: cairo-dock-dbus-plug-in-interface-python
 Architecture: all
-Depends: cairo-dock-dbus-plug-in (>= ${source:Version}), python3, ${misc:Depends}
+Depends: cairo-dock-dbus-plug-in (>= ${source:Version}), dbus-bin, ${misc:Depends}
 Description: library of D-Bus interface for Python of Cairo-dock
  A collection of official plug-ins and applets for cairo-dock.
  .
