@@ -1,86 +1,20 @@
-cairo-dock-plug-ins (3.6.105) noble; urgency=medium
+cairo-dock-plug-ins (3.7.0-ppa1~ubuntu24.04) noble; urgency=medium
 
-  * New development release
+  * New upstream release
 
- -- Daniel Kondor <kondor.dani@gmail.com>  Thu, 03 Dec 2026 10:19:22 +0100
+ -- Daniel Kondor <kondor.dani@gmail.com>  Sun, 6 Dec 2026 11:34:47 +0100
 
-cairo-dock-plug-ins (3.6.103) noble; urgency=medium
+cairo-dock-plug-ins (3.6.2) noble; urgency=medium
 
-  * New development release
+  * New upstream bugfix release
 
- -- Daniel Kondor <kondor.dani@gmail.com>  Tue, 27 Oct 2026 22:25:35 +0100
+ -- Daniel Kondor <kondor.dani@gmail.com>  Mon, 22 Dec 2025 13:03:31 +0100
 
-cairo-dock-plug-ins (3.6.102) noble; urgency=medium
+cairo-dock-plug-ins (3.6.1) noble; urgency=medium
 
-  * New development release
+  * New upstream bugfix release
 
- -- Daniel Kondor <kondor.dani@gmail.com>  Sat, 15 Aug 2026 23:57:58 +0100
-
-cairo-dock-plug-ins (3.6.101) noble; urgency=medium
-
-  * New development release
-
- -- Daniel Kondor <kondor.dani@gmail.com>  Mon, 20 Jul 2026 00:39:49 +0100
-
-cairo-dock-plug-ins (3.6.100) noble; urgency=medium
-
-  * New development release
-
- -- Daniel Kondor <kondor.dani@gmail.com>  Fri, 10 Jul 2026 23:10:37 +0100
-
-cairo-dock-plug-ins (3.6.99) noble; urgency=medium
-
-  * New development release
-
- -- Daniel Kondor <kondor.dani@gmail.com>  Sun, 19 Apr 2026 21:50:28 +0100
-
-cairo-dock-plug-ins (3.6.98) noble; urgency=medium
-
-  * New development release
-
- -- Daniel Kondor <kondor.dani@gmail.com>  Sun, 1 Mar 2026 17:39:02 +0100
-
-cairo-dock-plug-ins (3.6.97) noble; urgency=medium
-
-  * New development release
-
- -- Daniel Kondor <kondor.dani@gmail.com>  Sun, 11 Jan 2026 14:35:19 +0100
-
-cairo-dock-plug-ins (3.6.96) noble; urgency=medium
-
-  * New development release
-
- -- Daniel Kondor <kondor.dani@gmail.com>  Tue, 30 Dec 2025 20:21:53 +0100
-
-cairo-dock-plug-ins (3.6.95) noble; urgency=medium
-
-  * New development release
-
- -- Daniel Kondor <kondor.dani@gmail.com>  Fri, 26 Dec 2025 20:41:23 +0100
-
-cairo-dock-plug-ins (3.6.93) noble; urgency=medium
-
-  * New development release
-
- -- Daniel Kondor <kondor.dani@gmail.com>  Sun, 14 Dec 2025 18:24:35 +0100
-
-cairo-dock-plug-ins (3.6.92) noble; urgency=medium
-
-  * New development release
-
- -- Daniel Kondor <kondor.dani@gmail.com>  Sat, 13 Dec 2025 10:40:27 +0100
-
-cairo-dock-plug-ins (3.6.91) noble; urgency=medium
-
-  * New development release
-
- -- Daniel Kondor <kondor.dani@gmail.com>  Thu, 4 Dec 2025 22:39:11 +0100
-
-cairo-dock-plug-ins (3.6.90) noble; urgency=medium
-
-  * New development release
-
- -- Daniel Kondor <kondor.dani@gmail.com>  Tue, 4 Nov 2025 22:53:46 +0100
+ -- Daniel Kondor <kondor.dani@gmail.com>  Sun, 2 Nov 2025 20:41:52 +0100
 
 cairo-dock-plug-ins (3.6.0) noble; urgency=medium
 
